@@ -1,0 +1,8 @@
+# file esportati dall'app durante l'uso
+*.xlsx
+*.json
+!package.json
+
+# sistema
+.DS_Store
+Thumbs.db
