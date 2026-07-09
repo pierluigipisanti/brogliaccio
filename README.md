@@ -7,6 +7,11 @@ comunicazioni, con export in Excel.
 Un **singolo file HTML**. Doppio clic, si apre nel browser. Niente installazione,
 niente server, niente database, niente internet: **i dati restano sul PC**.
 
+![Il brogliaccio con il registro eventi della sala operativa](docs/registro.png)
+
+> 📖 Perché l'ho scritto e come si usa sul campo:
+> [articolo sul blog](https://volipindarici.com/blog/brogliaccio-registro-eventi/).
+
 ## Come si usa
 
 1. Apri `index.html` con un doppio clic.
