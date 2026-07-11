@@ -1,4 +1,4 @@
-# Brogliaccio — Registro Eventi
+# Brogliaccio — Registro Eventi per la Sala Operativa di Protezione Civile
 
 Registro eventi per la **sala operativa** di Protezione Civile / esercitazioni: un
 brogliaccio digitale che tiene la cronologia degli ingressi/uscite e delle
